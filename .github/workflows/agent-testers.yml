@@ -193,7 +193,7 @@ jobs:
   build-ios:
     needs: plan
     if: needs.plan.outputs.ios != '[]'
-    runs-on: macos-15
+    runs-on: xcode-27   # InIt needs Xcode 27: Xcode 26.x cannot type-check its onboarding art
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
