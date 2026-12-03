@@ -93,7 +93,7 @@
     "id": "clara",
     "platform": "ios",
     "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",
-    "goal": "Explore the app and judge whether it is worth paying for.",
+    "goal": "Explore Today, goals and circles and judge whether it feels polished enough to invite friends; refuse every permission (location, Health, contacts, camera) and check the app still works.",
     "locale": "fr-FR",
     "geo": [48.8566, 2.3522],
     "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "large", "theme": "light"}
@@ -111,7 +111,7 @@
     "id": "noah",
     "platform": "ios",
     "profile": "Sales rep, 41, big iPhone, the largest standard text size, always in a hurry.",
-    "goal": "Do the main task quickly between two meetings.",
+    "goal": "Get through onboarding fast, create one goal he can do daily, and log today's progress before his next meeting.",
     "locale": "en-US",
     "geo": [30.2672, -97.7431],
     "device": {"simulator": "iPhone 16 Pro Max", "ios": 18, "text_size": "extra-extra-extra-large", "theme": "light"}
@@ -120,7 +120,7 @@
     "id": "yuki",
     "platform": "ios",
     "profile": "Student, 20, reads Japanese, dark mode, expects a polished app.",
-    "goal": "Explore everything and decide whether she would recommend it to a friend.",
+    "goal": "Explore everything in dark mode (onboarding, Today, Focus, circles, profile) and decide whether she would recommend it to a friend.",
     "locale": "ja-JP",
     "geo": [34.6937, 135.5023],
     "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "medium", "theme": "dark"}
@@ -147,7 +147,7 @@
     "id": "sven",
     "platform": "ios",
     "profile": "Retired engineer, 80, reads Swedish, the largest accessibility text on a small iPhone.",
-    "goal": "Complete one task: every button must stay readable and reachable.",
+    "goal": "Finish onboarding and log progress on one goal: every button, including Milo's lines and the tab bar, must stay readable and reachable at the largest text size.",
     "locale": "sv-SE",
     "geo": [59.3293, 18.0686],
     "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "accessibility-extra-extra-extra-large", "theme": "dark", "increase_contrast": true, "reduce_motion": true}
@@ -174,7 +174,7 @@
     "id": "wei",
     "platform": "ios",
     "profile": "Accountant, 45, reads Simplified Chinese, careful, checks every number.",
-    "goal": "Complete the main task and check translations, dates and number formats.",
+    "goal": "Create a goal with a numeric target, log progress twice, and check that dates, streaks, percentages and numbers are correct and consistent across screens.",
     "locale": "zh-CN",
     "geo": [31.2304, 121.4737],
     "device": {"simulator": "iPhone 16e", "ios": 18, "text_size": "extra-large", "theme": "light"}

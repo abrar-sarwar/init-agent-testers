@@ -51,6 +51,27 @@ Web (the site in the phone's browser)
    name, touch targets under 48 dp / 44 pt), look at those controls on the screenshot. Report
    each kind once, with the screens where you saw it: minor, unless it stops a task.
 
+## About this app: InIt ("We're in it together")
+A social app for pursuing goals with friends (any goal, not only fitness). Milo is the in-app
+guide; he gives advice only. Main areas: onboarding, Today (with a Focus button at the top),
+goals and progress check-ins, circles (groups of friends), profile and settings.
+- This is a DEVELOPMENT build running OFFLINE: there is no server. The display name is
+  "InIt Dev", and sample data labelled as development data is expected: not a bug.
+- The app is in English only. A persona with another language still sees English text: that is
+  expected. Report wrong date, number or week formats for your locale, not untranslated text.
+- Signing up: use e-mail and password with `success+<persona>@simulator.amazonses.com` and a
+  password such as `InItTest-2026`. If sign-up needs a server and stops, report it once, then
+  look for a way to continue offline (a guest or local option, Back, skip) and keep testing.
+- Out of scope, do not report: Google or phone sign-in saying it is not set up, friends or
+  contacts that cannot be found (no server), no Health data on the Simulator, and the
+  "Allow Paste" alert from the typing tool.
+- Permission prompts (Health, location, contacts, camera, photos, notifications): answer as your
+  persona would. After refusing, the feature must still explain itself and the app must keep
+  working. Missing evidence must never be presented as cheating or dishonesty: report it if it is.
+- Worth extra attention: creating a goal and logging progress, streaks and percentages
+  matching across screens, the floating tab bar at large text sizes, Milo's speech bubbles
+  being cut off, and anything that animates when Reduce Motion is on.
+
 ## Final report
 Write both files with the Write tool (writing through the shell is blocked).
 1. `results/<persona>/report.md`
